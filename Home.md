@@ -55,7 +55,7 @@ insert into party (party_id,party_type_id,status_id,role_type_id) values ('999',
 ```  
 2. Secondly we create the person using the **partyId**
 ```SQL
-(party_id,first_name,middle_name,last_name,personal_title,gender,birth_date,height,weight) values ('999','krishna','pratap','kumawat','Mr.','M','2000-06-05');
+(party_id,first_name,middle_name,last_name,personal_title,gender,birth_date,height,weight) values ('999','krishna','pratap','kumawat','Mr.','Male','2000-06-05');
 ```
   
   
