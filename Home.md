@@ -17,7 +17,7 @@
   } ,
   {
   "Email_Address": "krishna.kumawat@hotwaxSystems.com"
-  "Purposes" :Primary E-mail Address"
+  "Purposes" :"Primary E-mail Address"
   },
   {"POSTAL_ADDRESS":"Mandsaur"
   "To Name":"Krishna"
