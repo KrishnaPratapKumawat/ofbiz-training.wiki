@@ -42,7 +42,7 @@
 			"postalCode":"452010",
 			"addressType":"Office"
 		}
-}
+
   ]
 }
   ```
